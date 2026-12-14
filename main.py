@@ -95,7 +95,6 @@ def main():
 
         print(f"\n--- CONDITIONS: {t}°C | Dew Point: {dp}°C | UV: {uv} | Wind: {wind}km/h ---")
 
-        # 2. Input with Smart Defaults
         dist_in = input("distance (km) [default 5.0]: ")
         dist = float(dist_in) if dist_in else 5.0
 
@@ -113,7 +112,6 @@ def main():
 
         base_sec = (p_min * 60) + p_sec
 
-        # 3. Execution
         runner = PaceAdjuster(t, h, dp, uv, wind, is_acc)
 
         adj_pace, penalty = runner.adjust_pace(base_sec)
